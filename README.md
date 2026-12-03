@@ -173,6 +173,16 @@ go build -o pitguard ./cmd/pitguard
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidance and [SECURITY.md](SECURITY.md) for vulnerability reporting.
 
+## Who builds this
+
+Built by [Kaamchor](https://bekaamchor.com/?utm_source=github&utm_medium=readme&utm_campaign=pitguard),
+a small team that connects the tools a business already uses to AI, with a person keeping the
+final say. If this looks like a problem you have,
+[book a free 30-minute call](https://bekaamchor.com/contact?utm_source=github&utm_medium=readme&utm_campaign=pitguard)
+or write to [hello@bekaamchor.com](mailto:hello@bekaamchor.com).
+More: [demos](https://github.com/Kaamchor-Solutions/demos) ·
+[all Kaamchor repos](https://github.com/Kaamchor-Solutions).
+
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
